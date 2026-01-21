@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+<head>
+<head>
+   <link rel="icon" href="https://fav.farm/👀">
+    <meta charset="UTF-8">
+        <title>My Web Dev Journey</title>
+        </head>
+ <style>
+     /* 1. Styling the Stats Bar */
+    .stats-container {
+     display: flex;
+     justify-content: space-around;
+     background: #f8f9fa;
+     padding: 15px;
+     border-radius: 15px;
+     margin: 20px 0;
+     }
+
+    .stat {
+     display: flex;
+     flex-direction: column;
+     }
+
+    .stat strong {
+     font-size: 1.2rem;
+     color: #007bff;
+     }
+
+    .stat span {
+     font-size: 0.7rem;
+     text-transform: uppercase;
+     color: #888;
+     }
+
+     /* 2. THE MOBILE MAGIC (Media Query) */
+     @media (max-width: 480px) {
+     .profile-card {
+      width: 95%;     /* Takes up more space on small phones */
+      padding: 20px;   /* Shrinks padding so text doesn't choke */
+      }
+
+      h1 { font-size: 1.5rem; } /* Makes name fit on one line */
+      }
+
+     /* Base button style (keeps the size and borders) */
+    .btn {
+    display: inline-block;
+    color: white;
+    border-radius: 12px;
+    padding: 14px;
+    text-decoration: none;
+    border: 2px solid black;
+    margin: 8px 0;
+    width: 90%;
+    font-weight: bold;
+    transition: 0.2s ease;
+    box-sizing: border-box;
+    }
+
+    .btn:hover {
+     transform: translate(-2px, -2px);	
+     box-shadow: 4px 4px 0px black;
+     filter: brightness(1.1); /* Makes the color pop on hover */
+     }
+
+     /* Specific Brand Colors */
+    .btn-email { background-color: #ea4335; }    /* Google Red */
+    .btn-x { background-color: #000000; }        /* X Black */
+    .btn-whatsapp { background-color: #25d366; } /* WhatsApp Green */
+    
+   /* 1. Global Setup */
+   body {
+   background-color: #FFF7ED; 
+   font-family: 'Inter', sans-serif; 
+   text-align: center;
+   color: black;
+   margin: 0;
+   padding: 100px 20px 20px 20px; /* Space for sticky nav */
+   }
+
+   /* 2. Sticky Header Logic */
+   .top-nav {
+   	position: fixed;  
+   	top: 0;
+   	left: 0;
+   	width: 100%;
+   	background-color: #007bff;
+   	color: white;
+   	padding: 15px 0;
+   	font-weight: bold;
+   	display: flex;
+   	justify-content: space-around;
+   	align-items: center;
+   	z-index: 1000;  
+   	box-shadow: 0px 2px 10px rgba(0,0,0,0.3);
+   	}
+
+   	.status-dot {
+    background: #28a745;
+    border: none;
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    animation: blink 1.5s infinite;
+    }
+
+    @keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+    }
+
+    /* 3. The Profile Card */
+    .profile-card {
+    background-color: white;
+    max-width: 450px;
+    width: 90%;
+    border-radius: 25px;
+    border: 2px solid black;
+    padding: 30px;
+    margin: 20px auto;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+    }
+
+    /* 4. The Image */
+    img {
+    border: 3px solid #007bff;
+    border-radius: 50%; 
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+    }
+
+    /* 5. The Buttons */
+    a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border-radius: 25px;
+    padding: 12px;
+    text-decoration: none;
+    border: 2px solid black;
+    margin: 10px;
+    width: 85%;
+    font-weight: bold;
+    transition: 0.3s;
+    }
+
+    a:hover {
+     background-color: #0056b3;
+     transform: translateY(-3px);
+    }
+    </style>
+    </head>
+    <body>
+
+     <header class="top-nav">
+      <span>Big-W's Portfolio 2026</span>
+      <button class="status-dot">Online</button>
+      </header>
+
+      <div class="profile-card">
+       <h1>My Web Dev Journey</h1>
+       <p>I am learning Front-End Development.</p>
+       <img src="https://play-lh.googleusercontent.com/7Ac5TgaL15Ra4bvFVHJKCdJp4qvnL4djZj5bKc6RN-MZjzrvkeHbJytek0NPTSdZcp8" alt="Big-W">
+
+        <h1>Big-W</h1>
+        <p>Aspiring Front-End Developer</p>
+
+        <hr> 
+        <h2>My Tech Skills</h2>
+        <ul style="list-style: none; padding: 0;">
+         <li>✅ HTML5 Semantics</li>
+         <li>✅ Terminal Commands (Termux)</li>
+         <li>✅ Folder Management</li>
+         </ul>
+
+         <hr>
+
+         <h2>About Me</h2>
+         <p>I am a <em>passionate tech enthusiast</em> currently learning Front-End Development. I love solving problems and turning ideas into live websites.</p>
+          <div class="stats-container">
+            <div class="stat">
+                <strong>3</strong>
+                    <span>Days</span>
+                      </div>
+                        <div class="stat">
+                            <strong>12</strong>
+                                <span>Projects</span>
+                                  </div>
+                                    <div class="stat">
+                                        <strong>100%</strong>
+                                            <span>Focus</span>
+                                              </div>
+                                              </div>
+         <hr>
+
+         <h2>Connect With Me</h2>
+           <a href="mailto:bigw7770@gmail.com" class="btn btn-email">📧 Email Me</a>
+           <a href="https://x.com/Pepping_Onchain" target="_blank" class="btn btn-x">🐦 Follow @Pepping_onchain</a>
+           <a href="https://wa.me/2347078962375" class="btn btn-whatsapp">📱 Chat on WhatsApp</a>
+    
+           </div>
+           </body>
+           </html>
+   
